@@ -2,7 +2,7 @@
 
 End-to-end machine learning web app that predicts whether a breast tumor is **Malignant** or **Benign**, built with **Logistic Regression** and deployed with **Streamlit**.
 
-🔗 **Live Demo:** _paste your Streamlit link here_
+🔗 **Live Demo:** https://ml-breast-cancer-nyzrr9vvdchrddluatjjr2.streamlit.app/
 
 > ⚠️ **Disclaimer:** This is an educational project and is **not** a medical diagnostic tool.
 
